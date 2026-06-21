@@ -1,0 +1,9 @@
+{
+  "name": "tklabs-peptides",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TK Labs Peptides storefront with Stripe checkout + zone shipping",
+  "dependencies": {
+    "stripe": "^22.2.1"
+  }
+}
